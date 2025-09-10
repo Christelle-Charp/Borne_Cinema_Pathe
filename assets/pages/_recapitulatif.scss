@@ -1,0 +1,175 @@
+@use "../abstracts/mixins" as *;
+@use "../abstracts/colors" as *;
+@use "../abstracts/variables" as *;
+
+
+.ticket{
+    height: 100vh;
+    
+    .container-fluid{
+        background-color: $primary-background-color;
+         @include d-flex-column;
+        gap: 1.5rem;
+        height: 100%;
+        margin: 0 auto;
+        .secondary-nav{
+            .container90{
+                padding-top: 2rem;
+                display: flex;
+                flex-direction: row;
+                justify-content: flex-end;
+            }
+        }
+        .container90{
+            @include d-flex-column;
+            gap: 1.5rem;
+            padding-top: 2rem;
+            align-items: center;
+            font-family: "HeptaSlab-Bold.ttf";
+            margin: 0 auto;
+            height: 100%;
+            .container-ticket{
+                background-color: $secondary-background-color;
+                padding: 2rem;
+                background-image: url(/assets/images/logo/cine-pathe.jpg);
+                background-repeat: no-repeat;
+                background-position: center;
+                background-size: 150%;
+                z-index: 0;
+                @include d-flex-column;
+                justify-content: space-between;
+                gap: 2rem;
+                width: 50%;
+                height: 60%;
+                position: relative;
+                &::before {
+                    content: "";
+                    position: absolute;
+                    inset: 0;
+                    background-color: rgba($secondary-background-color, 0.7);
+                    z-index: -1; // derrière le contenu mais devant l'image
+                }
+
+
+                .header-ticket{
+                    width: 100%;
+                    padding-top: 2rem;
+                    display: flex;
+                    justify-content: center;
+                    p{
+                        font-size: 17px;
+                        font-weight: bold;
+                    }
+                }
+                .body-ticket{
+                    @include d-flex-column;
+                    width: 100%;
+                    h3{
+                        font-family: "HeptaSlab-Bold.ttf";
+                        font-size: 21px;
+                        font-weight: bold;
+                    }
+                    .info{
+                        @include d-flex-column;
+                        
+                        .seance{
+                            @include d-flex-column;
+                            p{
+                               font-family: "HeptaSlab-Bold.ttf";
+                                font-size: 16px; 
+                                font-weight: bold;
+                            }
+                        }
+                    }
+                }
+                .footer-ticket{
+                    width: 100%;
+                    display: flex;
+                    justify-content: flex-end;
+                    .qr-code{
+                        width: 45%;
+                        aspect-ratio: 1;
+                    }
+                }
+
+            }
+            .remerciement{
+                display: flex;
+                justify-content: center;
+                width: 40%;
+                p{
+                    font-size: 16px;
+                    color: #6A6A6A;
+                    text-align: center;
+                    font-family: 'Heebo-Regular';
+                }
+            }
+        }
+
+    }
+}
+
+@media screen and (min-width: 1280px) {
+    .ticket{
+        
+        .container-fluid{
+            
+            gap: 2.25rem;
+           
+            
+            .container90{
+                
+                gap: 2.25rem;
+                
+                .container-ticket{
+                   
+                    gap: 3rem;
+                    width: 60%;
+                    height: 70%;
+                    
+
+
+                    .header-ticket{
+                        
+                        padding-top: 3rem;
+                        
+                        p{
+                             @include scale-desktop-font(17px);
+                        }
+                    }
+                    .body-ticket{
+                        
+                        h3{
+                            
+                            @include scale-desktop-font(21px);
+                            
+                        }
+                        .info{
+                           
+                            
+                            .seance{
+                               
+                                p{
+                                
+                                    @include scale-desktop-font(16px);
+                                    
+                                }
+                            }
+                        }
+                    }
+                    
+
+                }
+                .remerciement{
+                    
+                    width: 50%;
+                    p{
+                        @include scale-desktop-font(16px);
+                        
+                    }
+                }
+            }
+
+        }
+    }
+}

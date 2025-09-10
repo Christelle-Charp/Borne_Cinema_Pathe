@@ -1,0 +1,43 @@
+@mixin d-flex-column{
+    display: flex;
+    flex-direction: column;
+}
+
+@mixin container90{
+    width: 90%;
+    margin: auto;
+}
+
+@mixin container85{
+    width: 85%;
+    margin: auto;
+}
+
+@mixin container80{
+    width: 80%;
+    margin: auto;
+}
+
+@mixin container70{
+    width: 70%;
+    margin: auto;
+}
+
+@mixin hover-scale-shadow(
+  $scale: 1.1,
+  $shadow: 0 8px 20px rgba(0, 0, 0, 0.2),
+  $duration: 0.3s,
+  $easing: ease
+) {
+  transition: transform $duration $easing, box-shadow $duration $easing;
+
+  &:hover,
+  &:focus {
+    transform: scale($scale);
+    box-shadow: $shadow;
+  }
+}
+
+@mixin scale-desktop-font($size, $ratio: 1.5){
+    font-size: calc(#{$size} * #{$ratio});
+}

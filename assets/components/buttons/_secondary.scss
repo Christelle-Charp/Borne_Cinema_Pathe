@@ -1,0 +1,25 @@
+@use "../../abstracts/variables" as *;
+@use "../../abstracts/mixins" as *;
+@use "../../abstracts/colors" as *;
+
+.secondary-btn{
+    background-color: $secondary-color;
+    color: $secondary-background-color;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 21px;
+    font-size: 11px;
+    font-family: 'Heebo-ExtraBold';
+    padding: 0.5rem 1rem;
+    width: fit-content;
+    @include hover-scale-shadow(1.1);
+}
+
+@media screen and (min-width: 1280px) {
+    .secondary-btn{
+        
+        @include scale-desktop-font(11px);
+    
+    }
+}

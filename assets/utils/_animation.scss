@@ -1,0 +1,15 @@
+@use "../abstracts/mixins" as *;
+@use "../abstracts/colors" as *;
+@use "../abstracts/variables" as *;
+
+@keyframes bouncePanier {
+    0%   { transform: scale(1); }
+    30%  { transform: scale(1.05); }
+    50%  { transform: scale(0.98); }
+    70%  { transform: scale(1.02); }
+    100% { transform: scale(1); }
+}
+
+.panier-bounce {
+    animation: bouncePanier 0.4s ease;
+}

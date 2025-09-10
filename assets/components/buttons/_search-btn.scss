@@ -1,0 +1,30 @@
+@use "../../abstracts/variables" as *;
+@use "../../abstracts/mixins" as *;
+@use "../../abstracts/colors" as *;
+
+.search-btn{
+    background-color: #202020;
+    color: $secondary-background-color;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+    font-size: 16px;
+    font-family: 'Heebo-Medium';
+    padding: 0.5rem 0rem;
+    width: 7rem;
+    border: #202020;
+
+}
+
+@media screen and (min-width: 1280px) {
+    .search-btn{
+        
+        gap: 1.5rem;
+        @include scale-desktop-font(16px);
+        
+        width: 10rem;
+
+    }
+}

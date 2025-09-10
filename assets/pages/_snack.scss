@@ -1,0 +1,158 @@
+@use "../abstracts/mixins" as *;
+@use "../abstracts/colors" as *;
+@use "../abstracts/variables" as *;
+
+.choix-snack{
+    height: 100vh;
+    overflow-y: auto;
+    .container-fluid{
+        .secondary-nav{
+            .container90{
+                padding-top: 2rem;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
+        background-color: $secondary-background-color;
+        @include d-flex-column;
+        gap: 1.5rem;
+        padding-bottom: 5rem;
+        .container90{
+            @include d-flex-column;
+            gap: 0.5rem;
+            padding-top: 3rem;
+            h2{
+                align-self: center;
+            }
+            .container-snack{
+                display: flex;
+                flex-wrap: wrap;
+                gap: 1rem;
+                width: 100%;
+
+                
+            }
+        }
+        .panier{
+            width: 100%;
+            flex: 1;
+            background-color: $secondary-background-color;
+            border-top: 1px solid #D9D9D9;
+            .container70{
+                margin: 0;
+                @include d-flex-column;
+                align-items: flex-start;
+                padding-top: 2rem;
+                padding-left: 2rem;
+                h4{
+                    padding-bottom: 0.5rem;
+                }
+                .container-recap{
+                    width: 100%;
+                    .container-article{
+                        width: 100%;
+                        @include d-flex-column;
+                        .article{
+                            display: flex;
+                            justify-content: space-between;
+                            padding-right: 2rem;
+                            font-family: 'Heebo-Bold';
+                            font-size: 17px;
+                            color: $secondary-color;
+                            span{
+                                font-family: 'Heebo-Medium';
+                            }
+                            
+                        }
+                        .article-sup{
+                            display: flex;
+                            justify-content: space-between;
+                            align-items: center;
+                            padding-right: 0rem;
+                            font-family: 'Heebo-Bold';
+                            font-size: 17px;
+                            color: $secondary-color;
+                            span{
+                                font-family: 'Heebo-Medium';
+                            }
+                            .align{
+                                display: flex;
+                                gap: 0.9rem;
+                                align-items: center;
+                                .icone{
+                                    width: 18px;
+                                    height: 18px;
+                                    background-color: $primary-color;
+                                    border-radius: 50%;
+                                    padding: 2px;
+                                }
+                            }
+                            
+                            
+                        }
+                    }
+                }
+                
+            }
+        }
+    }
+}
+@media screen and (min-width: 1280px) {
+    .choix-snack{
+    
+        .container-fluid{
+            
+            padding-bottom: 7rem;
+            .container90{
+                
+                gap: 1rem;
+                
+                .container-snack{
+                    gap: 1.5rem;
+                    
+
+                    
+                }
+            }
+            .panier{
+                
+                .container70{
+                    
+                    padding-top: 2rem;
+                    padding-left: 2rem;
+                    
+                    
+                    .container-recap{
+                        
+                        .container-article{
+                            
+                            .article{
+                                
+                                @include scale-desktop-font(17px);
+                                
+                                
+                            }
+                            .article-sup{
+                                
+                                @include scale-desktop-font(17px);
+                                
+                                .align{
+                                    
+                                    .icone{
+                                        width: 27px;
+                                        height: 27px;
+                                        padding: 3px;
+                                    }
+                                }
+                                
+                                
+                            }
+                        }
+                    }
+                    
+                }
+            }
+        }
+    }
+}

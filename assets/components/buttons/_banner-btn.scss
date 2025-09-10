@@ -1,0 +1,39 @@
+@use "../../abstracts/variables" as *;
+@use "../../abstracts/mixins" as *;
+@use "../../abstracts/colors" as *;
+
+.banner-btn{
+    background-color: $primary-color;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 15px;
+    font-size: 21px;
+    font-family: 'Heebo-Medium';
+    padding: 2.5rem 7rem;
+    width: fit-content;
+    @include hover-scale-shadow(1.1);
+    
+
+
+    .icone{
+        width: 1.4rem;
+        transform: rotate(315deg);
+    }
+}
+
+@media screen and (min-width: 1280px) {
+    .banner-btn{
+       
+        gap: 1.5rem;
+        
+        @include scale-desktop-font(21px);
+          
+
+        .icone{
+            width: 2.1rem;
+            transform: rotate(315deg);
+        }
+    }
+}

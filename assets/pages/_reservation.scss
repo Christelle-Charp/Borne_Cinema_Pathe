@@ -1,0 +1,148 @@
+@use "../abstracts/mixins" as *;
+@use "../abstracts/colors" as *;
+@use "../abstracts/variables" as *;
+
+.selection-place{
+    .choix-place{
+        height: 100%;
+        background-color: #ffffff;
+        .container-fluid{
+            height: calc(100% - 8rem);
+            .container85{
+                @include d-flex-column;
+                height: 100%;
+                justify-content: space-between;
+                align-items: center;
+                padding-top: 4rem;
+                .titre{
+                    @include d-flex-column;
+                    justify-content: center;
+                    align-items: center;
+                    p{
+                        font-family: 'Heebo-Regular';
+                        font-size: 15px;
+                        color: #666666;
+                        
+                    }
+                }
+
+                .ecran{
+                    display: flex;
+                    align-items: center;
+                    gap: 1rem;
+                    width: 100%;
+                    .trait{
+                        height: 10px;
+                        flex: 1;
+                        background-color: #daa846;
+                    }
+                    p{
+                        width: 8rem;
+                        text-align: center;
+                        color: #daa846;
+                        font-family: 'Heebo-Bold';
+                        font-size: 20px;
+
+                    }
+                }
+                .legende{
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    width: 100%;
+                    padding-bottom: 1rem;
+                    .legende-siege{
+                        display: flex;
+                        gap: 2rem;
+                        align-items: center;
+                        .siege{
+                            display: flex;
+                            gap: 0.5rem;
+                            align-items: center;
+                            .icone{
+                                width: 25px;
+                                height: 25px;
+                            }
+                            p{
+                                font-family: 'Heebo-Medium';
+                                font-size: 11px;
+                                color: $secondary-color;
+                            }
+                        }
+                    }
+                    #places-reservees{
+                        font-family: 'Heebo-Medium';
+                        font-size: 11px;
+                        color: $secondary-color;
+                    }
+                    
+                }
+            }
+            
+        }
+    }
+    
+}
+@media screen and (min-width: 1280px) {
+    .selection-place{
+        .choix-place{
+            .container-fluid{
+                .container85{
+                    padding-bottom: 3rem;
+                    .titre{
+                        p{
+                            @include scale-desktop-font(15px);
+
+                        }
+                    }
+
+                    .ecran{
+                        gap: 1.5rem;
+                        
+                        .trait{
+                            height: 15px;
+                            
+                        }
+                        p{
+                            width:12rem;
+                            
+                            @include scale-desktop-font(20px);
+
+                        }
+                    }
+                    .legende{
+                        
+                        .legende-siege{
+                            
+                            gap: 3rem;
+                            
+                            .siege{
+                                
+                                gap: 1rem;
+                                
+                                .icone{
+                                    width: 38px;
+                                    height: 38px;
+                                }
+
+                                p{
+                                    @include scale-desktop-font(11px);
+
+                                }
+                            }
+                        }
+                        #places-reservees{
+                            @include scale-desktop-font(11px);
+                        }
+                        
+                    }
+                }
+                
+            }
+        }
+        
+    }
+}
+
+
+

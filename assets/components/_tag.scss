@@ -1,0 +1,38 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+@use "../abstracts/colors" as *;
+
+.tag-age{
+    
+    background-color: #6e6a6a;
+    border-radius: 50%;
+    color: #090a0b;
+    width: 1.5rem;
+    height: 1.5rem;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tag-violence{
+    background-color: #6e6a6a;
+    border-radius: 50%;
+    color: #090a0b;
+    width: 1.5rem;
+    height: 1.5rem;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tag-nouveau{
+    background-color: red;
+    border-radius: 5px;
+    padding: 0 0.5rem;
+    width: fit-content;
+}
+
+.tag-handi{
+    width: 1.25rem;
+    height: 1.25rem;
+}

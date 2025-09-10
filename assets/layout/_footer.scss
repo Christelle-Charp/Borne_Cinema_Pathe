@@ -1,0 +1,149 @@
+@use "../abstracts/colors" as *;
+@use "../abstracts/mixins" as *;
+@use "../abstracts/variables" as *;
+
+footer{
+    width: 100%;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 50;
+    height: 4rem;
+    display: flex;
+    justify-content: flex-end;
+    overflow: hidden;
+    .row1{
+        background-color: $primary-color;
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+        .container56{
+            width: 55.5%;
+            display: flex;
+            justify-content: flex-end;
+            #btn-reserver{
+                width: 100%;
+                
+                display: flex;
+                gap: 1.5rem;
+                align-items: center;
+                justify-content: center;
+                p{
+                    font-family: 'Heebo-ExtraBold';
+                    font-size: 19px;
+                    color: #181818;
+                }
+                .icone{
+                    width: 3rem;
+                }
+            }
+            
+        }
+    }
+    .row2{
+        background-color: $primary-color;
+        width: 100%;
+        display: flex;
+        justify-content: flex-end;
+        .container56{
+            width: 56%;
+            display: flex;
+            justify-content: flex-end;
+            .total{
+                width: 70%;
+                background-color: #FFDC7D;
+                display: flex;
+                padding: 0 2rem;
+                justify-content: space-between;
+                align-items: center;
+                p{
+                    font-family: 'Heebo-Medium';
+                    font-size: 17px;
+                    color: #000000;
+                }
+                .prix{
+                    font-family: 'Heebo-ExtraBold';
+                    font-size: 21px;
+                    color: $secondary-color;
+                }
+            }
+            #btn-reserver{
+                width: 30%;
+                display: flex;
+                gap: 1rem;
+                align-items: center;
+                justify-content: center;
+                p{
+                    font-family: 'Heebo-ExtraBold';
+                    font-size: 19px;
+                    color: #181818;
+                }
+                .icone{
+                    width: 2rem;
+                }
+            }
+            
+        }
+    }
+    
+}
+
+@media screen and (min-width: 1280px) {
+    footer{
+        
+        height: 6rem;
+        
+        .row1{
+            
+            .container56{
+                
+                #btn-reserver{
+                    
+                    gap: 2rem;
+                    
+                    p{
+                        @include scale-desktop-font(19px);
+                    }
+                    .icone{
+                        width: 4.5rem;
+                    }
+                }
+                
+            }
+        }
+        .row2{
+            
+            .container56{
+                
+                .total{
+                    
+                    p{
+                        
+                        @include scale-desktop-font(17px);
+                        
+                    }
+                    .prix{
+                        
+                        @include scale-desktop-font(21px);
+                        
+                    }
+                }
+                #btn-reserver{
+                    
+                    gap: 1.5rem;
+                    
+                    p{
+                        
+                        @include scale-desktop-font(19px);
+                        
+                    }
+                    .icone{
+                        width: 3rem;
+                    }
+                }
+                
+            }
+        }
+        
+    }
+}

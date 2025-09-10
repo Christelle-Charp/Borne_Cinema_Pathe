@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Finalisez votre réservation en toute sécurité avec votre carte bancaire ou votre compte Google Pay">
+    <title>Paiement</title>
+    <link rel="stylesheet" href="/css/main.css">
+	<link rel="stylesheet" href="/font/styles.css">
+    <link rel="icon" href="/favicon.png" type="image/png">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/index.html" title="Retour à la page d'accueil de votre cinéma Pathé">Accueil</a>
+            <img src="/assets/images/icons/fleche.png" alt="Fleche pour marquer l'étape suivante" class="icone">
+            <a href="recherche.html" title="Retour à la page de recherche de votre cinéma Pathé">Choisir une séance</a>
+            <img src="/assets/images/icons/fleche.png" alt="Fleche pour marquer l'étape suivante" class="icone">
+            <a href="reservation.html" title="Retour à la page de selection de vos places de votre cinéma Pathé">Vos places</a>
+            <img src="/assets/images/icons/fleche.png" alt="Fleche pour marquer l'étape suivante" class="icone">
+            <a href="tarif.html" title="Retour à la page de selection de vos tarifs de votre cinéma Pathé">Tarifs</a>
+            <img src="/assets/images/icons/fleche.png" alt="Fleche pour marquer l'étape suivante" class="icone">
+            <a href="snack.html" title="Retour à la page de selection des snacks de votre cinéma Pathé">Snacks</a>
+            <img src="/assets/images/icons/fleche.png" alt="Fleche pour marquer l'étape suivante" class="icone">
+            <p>Paiement</p>
+        <nav>
+    </header>
+    <main>
+        <section class="paiement" id="paiement">
+            <h1 class="cache">Sélectionner votre moyen de paiement</h1>
+            <div class="grid">
+                <article class="film-choisi partie-gauche" id="film-choisi"></article>
+                <article class="choix-paiement partie-droite" id="choix-paiement">
+                    <div class="container-fluid">
+                        <div class="secondary-nav" id="secondary-nav">
+                        </div>
+                        <div class="container90">
+                            <h2>Paiement sécurisé</h2>
+                            <div class="container-paiements">
+                                <h3>Choisir mon mode de paiement</h3>
+                                <div class="container-paiement" >
+                                    <div class="header" role="button" tabindex="0" id="cb">
+                                        <h4>Carte bancaire</h4>
+                                        <div class="align">
+                                            <img src="/assets/images/icons/visa.png" alt="Logo pour payer en Visa" class="icone">
+                                            <img src="/assets/images/icons/mastercard.png" alt="Logo pour payer en Master Card" class="icone">
+                                            <img src="/assets/images/icons/american-express.png" alt="Logo pour payer en American Express" class="icone">
+                                        </div>
+                                    </div>
+                                    <form id="form-cb">
+                                        <div class="wrapper-label">
+                                            <label for="numero">Numéro de carte</label>
+                                            <div class="wrapper-input-carte">
+                                                <input type="text" name="numero" id="numero" value="">
+                                            </div>
+                                            <div class="error-box" id="numeroError"></div>
+                                        </div>
+                                        <div class="align">
+                                            <div class="wrapper-label">
+                                                <label for="date">Date d'expiration</label> 
+                                                <div class="wrapper-input-calendar">
+                                                    <input type="text" name="date" id="date" value="" placeholder="MM/AA" >
+                                                </div>
+                                                <div class="error-box" id="dateError"></div>                                               
+                                            </div>
+                                            <div class="wrapper-label">
+                                                <label for="cripto">Cryptogramme</label>
+                                                    <div class="wrapper-input-cadenas">
+                                                        <input type="text" name="cripto" id="cripto" value="" >
+                                                    </div>
+                                                <div class="error-box" id="criptoError"></div>
+                                            </div>
+                                        </div>
+                                    </form>
+                                </div>
+                                <div class="container-paiement" >
+                                    <div class="header" role="button" tabindex="0" id="gpay">
+                                        <h4>Google Pay</h4>
+                                        <img src="/assets/images/icons/google-pay.png" alt="Logo pour payer avec Google Pay" class="icone-gpay">
+                                    </div>
+                                    <div class="cta" id="cta-gpay">
+                                        <a href="#" title="Accedez au pyement avec Google Pay" class="gpay-btn">
+                                            <span>Commander avec </span>
+                                            <img src="/assets/images/icons/google-pay-blanc.png" alt="Logo pour payer avec Google Pay">
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer id="footer"></footer>
+    <script src="/js/film_choisi.js"></script>
+    <script src="/js/choix_paiement.js"></script>
+    <script src="/js/footer.js"></script>
+</body>
+</html>

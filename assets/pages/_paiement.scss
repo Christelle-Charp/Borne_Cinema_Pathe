@@ -1,0 +1,121 @@
+@use "../abstracts/mixins" as *;
+@use "../abstracts/colors" as *;
+@use "../abstracts/variables" as *;
+
+.choix-paiement{
+    height: 100vh;
+    .container-fluid{
+        .secondary-nav{
+            .container90{
+                padding-top: 2rem;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+            }
+        }
+        background-color: $primary-background-color;
+        @include d-flex-column;
+        gap: 1.5rem;
+        padding-bottom: 5rem;
+        height: 100%;
+        margin: 0 auto;
+        .container90{
+            @include d-flex-column;
+            gap: 2rem;
+            padding-top: 1rem;
+            align-items: center;
+            margin: 0 auto;
+
+            .container-paiements{
+                width: 100%;
+                @include d-flex-column;
+                gap: 1rem;
+                padding: 2rem;
+                background-color: $secondary-background-color;
+                border-radius: 10px;
+                .container-paiement{
+                    width: 100%;
+                    @include d-flex-column;
+                    padding: 1rem;
+                    border-radius: 10px;
+                    border: $primary-color 3px solid;
+                    gap: 2rem;
+                    
+                    .header{
+                        width: 100%;
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        .align{
+                            display: flex;
+                            gap: 0.5rem;
+                            align-items: center;
+                            .icone{
+                                width: 30px;
+                                object-fit: contain;
+                            }
+                        }
+                        .icone-gpay{
+                            border: #7b7b7b 1px solid;
+                            border-radius: 25px;
+                            padding: 0.5rem;
+                            width: 60px;
+                        }
+                    }
+                    
+                    .cta{
+                        width: 100%;
+                        display: none;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media screen and (min-width: 1280px) {
+    .choix-paiement{
+        
+        .container-fluid{
+           
+            
+            gap: 2.25rem;
+            
+
+            .container90{
+                
+                gap: 3rem;
+                
+
+                .container-paiements{
+                    
+                    gap: 1.5rem;
+                    
+                    .container-paiement{
+                        
+                        gap: 3rem;
+                        
+                        .header{
+                            
+                            .align{
+                                
+                                gap: 1rem;
+                                
+                                .icone{
+                                    width: 45px;
+                                    
+                                }
+                            }
+                            .icone-gpay{
+                                
+                                width: 90px;
+                            }
+                        }
+                        
+                    
+                    }
+                }
+            }
+        }
+    }
+}

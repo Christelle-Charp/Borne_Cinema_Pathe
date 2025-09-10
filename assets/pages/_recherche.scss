@@ -1,0 +1,114 @@
+@use "../abstracts/mixins" as *;
+@use "../abstracts/colors" as *;
+@use "../abstracts/variables" as *;
+
+
+.catalogue{
+    background-color: #090a0b;
+    @include d-flex-column;
+    min-height: 100vh;
+    align-items: flex-start;
+    justify-content: flex-start;
+    .container90{
+        margin: 2rem auto;
+        .row{
+            @include d-flex-column;
+            margin-top: 2rem;
+            position: relative;
+            .primary-btn{
+                background-color: #202020;
+                align-self: flex-end;
+            }
+
+            .search-bar{
+                display: flex;
+                gap: 1rem;
+
+                .search-input{
+                    background-color: #202020;
+                    display: flex;
+                    align-items: center;
+                    gap: 0.5rem;
+                    padding-left: 1rem;
+
+                    input{
+                        background-color: #202020;
+                        color: $secondary-background-color;
+                        border: none;
+                        justify-content: stretch;
+                        font-size: 16px;
+                        font-family: 'Heebo-Medium';
+                    }
+                    .icone{
+                        height: 1.3rem;
+                        
+                    }
+                }
+            }
+            .container-films{
+                padding: 3rem 0rem;
+                @include d-flex-column;
+                gap: 4.3rem;
+
+                .film{
+                    @include d-flex-column;
+                    gap: 0.5rem;
+                    color: $secondary-background-color;
+                    
+                    .container-seances{
+                        display: flex;
+                        flex-wrap: wrap;
+                        gap: 0.5rem;
+
+                        
+                    }
+                }
+            }
+            
+        }
+    }
+}
+
+@media screen and (min-width: 1280px) {
+
+    .catalogue{
+        
+        .container90{
+            
+            .row{
+                
+                
+                .search-bar{
+                    
+                    gap: 1.5rem;
+
+                    .search-input{
+                        gap: 1rem;
+                        input{
+                            @include scale-desktop-font(16px);
+                        }
+                        .icone{
+                            height: 1.9rem;
+                            
+                        }
+                    }
+                }
+                .container-films{
+
+                    .film{
+                        gap: 1rem;
+                        
+                        
+                        .container-seances{
+                            
+                            gap: 1rem;
+
+                            
+                        }
+                    }
+                }
+                
+            }
+        }
+    }
+}

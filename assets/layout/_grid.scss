@@ -1,0 +1,26 @@
+@use "../abstracts/colors" as *;
+@use "../abstracts/mixins" as *;
+@use "../abstracts/variables" as *;
+
+.grid{
+    display: grid;
+    grid-template-columns: 44% 56%;
+    grid-template-areas: "colG colD";
+    height: 100vh;
+}
+
+.partie-gauche{
+    grid-area: colG;
+}
+
+.partie-droite{
+    grid-area: colD;
+    position: relative;
+}
+
+.grid2{
+    display: grid;
+    grid-template-columns: 44% 56%;
+    grid-template-areas: "colG colD";
+    
+}

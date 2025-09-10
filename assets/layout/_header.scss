@@ -1,0 +1,53 @@
+@use "../abstracts/mixins" as *;
+@use "../abstracts/colors" as *;
+@use "../abstracts/variables" as *;
+
+header{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 80%;
+    z-index: 100;
+    nav{
+        display: flex;
+        gap: 0.5rem;
+        width: 80%;
+        padding: 1.5rem;
+        justify-content: flex-start;
+        align-items: center;
+        margin-left: 2rem;
+        p{
+            text-decoration: underline;
+            display: block;
+        }
+        a, p{
+            font-family: 'Heebo-Medium';
+            font-size: 12px;
+            color: $secondary-background-color;
+        }
+        .icone{
+            width: 10px;
+            height: 10px;
+        }
+    }
+}
+@media screen and (min-width: 1280px) {
+    header{
+        
+        nav{
+            
+            gap: 1rem;
+            
+            
+            a, p{
+                
+                @include scale-desktop-font(12px);
+                
+            }
+            .icone{
+                width: 15px;
+                height: 15px;
+            }
+        }
+    }
+}

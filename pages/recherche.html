@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez tous les films à l'affiches de votre cinéma Pathé et choisissez votre séance.">
+    <title>Recherche</title>
+    <link rel="stylesheet" href="/css/main.css">
+	<link rel="stylesheet" href="/font/styles.css">
+    <link rel="icon" href="/favicon.png" type="image/png">
+</head>
+<body>
+    <header id="header">
+        <nav>
+            <a href="/index.html" title="Retour à la page d'accueil de votre cinéma Pathé">Accueil</a>
+            <img src="/assets/images/icons/fleche.png" alt="Fleche pour marquer l'étape suivante" class="icone">
+            <p>Choisir une séance</p>
+        <nav>
+    </header>
+    <main>
+        <section class="catalogue">
+            <div class="container90">
+                <div class="row">
+                    <a href="/index.html" title="Retour à la page d'accueil de votre cinéma Pathé" class="primary-btn">
+                        <img src="/assets/images/icons/fleche.png" alt="Fleche de retour à la page d'accueil de votre cinéma Pathé" class="icone">
+                        Retour
+                    </a>
+                    <div class="search-bar">
+                        <select name="genre" id="search-genre" class="search-btn">
+                            <option selected value="">Genres</option>
+                            <option value="Action">Action</option>
+                            <option value="Animation">Animation</option>
+                            <option value="Arts Martiaux">Arts Martiaux</option>
+                            <option value="Aventure">Aventure</option>
+                            <option value="Comédie">Comédie</option>
+                            <option value="Épouvante">Épouvante</option>
+                            <option value="Fantastique">Fantastique</option>
+                            <option value="Thriller">Thriller</option>
+                        </select>
+                        <button onclick="searchBy4K()" class="search-btn">4K</button>
+                        <select name="langue" id="search-langue" class="search-btn">
+                            <option selected value="">Langues</option>
+                            <option value="vf">Français</option>
+                            <option value="vost">VOST</option>
+                        </select>
+                        <div class="search-input">
+                            <img src="/assets/images/icons/loupe.png" alt="Loupe pour lancer votre recherche par mot clé" class="icone" onclick="searchByText()">
+                            <input type="text" name="search-text" id="search-text" placeholder="Rechercher..." value="">
+                        </div>
+                    </div>
+                    <div id="video-modal" class="modal">
+                        <div class="container-modal">
+                            <span class="close" role="button" tabindex="0">&times;</span>
+                            <iframe id="video-frame" 
+                                width="100%" height="500" 
+                                frameborder="0" 
+                                allow="autoplay; encrypted-media" 
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+                    </div>
+                    <div class="pointer" id="pointer"></div>  
+                    <div id="container-films" class="container-films">
+                    </div>
+                    <a href="#header" class="btn-btt" id="btn-btt" title="Revenir en haut de la page">
+                        <img src="/assets/images/icons/fleche.png" alt="Fleche pour revenir en haut de l'écran">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="/js/recherche.js"></script> 
+</body>
+</html>

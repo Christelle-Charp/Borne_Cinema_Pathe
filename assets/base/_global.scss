@@ -1,0 +1,129 @@
+@use "../abstracts/colors" as *;
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+body{
+    width: 100vw;
+}
+
+main{
+    width: 100%;
+}
+
+h1{
+    font-family: 'Heebo-Light';
+    font-size: 50px;
+    color: $secondary-background-color;
+    line-height: 0.9;
+    
+}
+
+h2{
+    font-family: 'Heebo-Bold';
+    font-size: 30px;
+    color: $secondary-color;
+}
+
+h3{
+    font-size: 20px;
+}
+
+h4{
+    font-family: 'Heebo-Bold';
+    font-size: 17px;
+    color: #121212;
+}
+h5{
+   font-family: 'Heebo-Regular';
+    font-size: 7px;
+    color: #181818; 
+}
+
+li{
+    font-family: 'Heebo-Regular';
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+}
+
+.logo{
+    width: 6.7rem;
+    object-fit: cover;
+}
+
+.cache{
+    position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+
+}
+
+.container-fluid{
+    width: 100%;
+}
+
+.container90{
+    @include container90
+}
+
+.container85{
+    @include container85
+}
+
+.container80{
+    @include container80
+}
+
+.container70{
+    @include container70
+}
+
+.error-box{
+    color: red;
+    
+}
+
+.pointer{
+    width: 80px;
+    height: 80px;
+    border: 1px solid #121212;
+    background-color: rgba($primary-background-color, 0.6) ; 
+    filter: blur(15px);
+    border-radius: 100%;
+    position: fixed;
+    transform: translate(-50%, -50%);
+    transition: scale 0.3s ease;
+    pointer-events: none;
+    z-index: 1000;
+    display: none;
+    opacity: 0.8;
+}
+
+
+
+@media screen and (min-width: 1280px) {
+    h1{
+        @include scale-desktop-font(50px);
+    }
+
+    h2{
+        @include scale-desktop-font(30px);
+    }
+
+    h3{
+        @include scale-desktop-font(20px);
+    }
+
+    h4{
+        @include scale-desktop-font(17px);
+    }
+
+    h5{
+        @include scale-desktop-font(7px);
+    }
+            
+}
