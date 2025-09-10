@@ -91,9 +91,6 @@ Ce projet m’a permis de consolider et d’élargir mes compétences en dévelo
 - Gestion des états et des interactions complexes : entre la sélection des places, les filtres dynamiques, le panier snack et le récapitulatif final, j’ai appris à gérer des flux utilisateurs non linéaires tout en conservant la fluidité et la cohérence de l’application.
 - Montée en autonomie : ce projet m’a permis de prendre des décisions techniques, de résoudre des bugs complexes, et de m’adapter aux contraintes du cahier des charges sans dépendre d’un backend.
 
-## 👩‍💻 Démo en ligne
-
-👉 https://christelle-charp.github.io/Borne_Cinema_Pathe/
 
 ## 👩‍💻 Auteur
 
