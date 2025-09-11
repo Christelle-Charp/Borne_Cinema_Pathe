@@ -3,6 +3,7 @@
 @use "../abstracts/variables" as *;
 
 .film-choisi{
+    height: 100vh;
     .container-fluid{
         position: relative;
         height: 100vh;
@@ -44,7 +45,7 @@
             bottom: 0;
             z-index: 57; 
             @include d-flex-column;
-            padding-top: 11.5rem;
+            padding-top: 6rem;
             gap: 2rem;
             align-items: center;
             .logo{
@@ -101,7 +102,7 @@
         .container-fluid{
 
             .contenu{
-                
+                padding-top: 9rem;
                 gap: 3rem;
                 .logo{
                     width: 147px;

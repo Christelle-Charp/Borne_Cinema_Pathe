@@ -43,27 +43,60 @@
                 .row{
                     @include d-flex-column;
                     margin-top: 2.5rem;
-                    gap: 12.8rem;
+                    gap: 8rem;
                     
                     
 
                     .cta{
                         @include d-flex-column;
-                        gap: 4rem;
+                        gap: 3rem;
                         span{
                             display: block;
                             font-family: 'Heebo-Black';
                             font-size: 96px;
                             
                         }
-                        @media screen and (min-width: 1280px) {
-                            span{
-                                @include scale-desktop-font(96px)
-                            }
-                        }
+                        
                     }
                 }
             }
         }
     }
+}
+
+@media screen and (min-width: 1280px) {
+    .banner{
+    .container-fluid{
+        
+       
+
+        .caroussel{
+           
+
+           
+
+            article{
+                
+                .row{
+                    
+                    gap: 12.8rem;
+                    
+                    
+
+                    .cta{
+                        
+                        gap: 4rem;
+                        span{
+                            
+                            @include scale-desktop-font(96px)
+                            
+                            
+                        }
+                        
+                    }
+                }
+            }
+        }
+    }
+}
 }

@@ -3,6 +3,8 @@
 @use "../abstracts/variables" as *;
 
 .selection-place{
+    height: 100vh;
+    overflow-y: auto;
     .choix-place{
         height: 100%;
         background-color: #ffffff;
